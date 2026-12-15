@@ -1,0 +1,14 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog archive — Rodrigo Setti</title><meta name="description" content="Earlier writing by Rodrigo Setti.">
+<meta name="theme-color" content="#f7f4ec"><meta property="og:title" content="Blog archive — Rodrigo Setti"><meta property="og:description" content="Earlier writing by Rodrigo Setti."><meta property="og:type" content="website"><meta property="og:url" content="https://rodrigosetti.github.io/archive.html"><meta property="og:image" content="https://rodrigosetti.github.io/portfolio-assets/cover.webp">
+<link rel="canonical" href="https://rodrigosetti.github.io/archive.html"><link rel="icon" href="/portfolio-assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/portfolio-assets/site.css">
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap"><a class="wordmark" href="/">Rodrigo Setti.</a><nav aria-label="Main navigation"><ul class="nav">
+<li><a href="/#projects" >Projects</a></li><li><a href="/#writing">Writing</a></li><li><a href="/about/" >About</a></li><li class="external"><a href="https://github.com/rodrigosetti">GitHub ↗</a></li></ul></nav></div></header>
+<main id="main"><div class="wrap archive"><p class="eyebrow">Earlier writing</p><h1>Blog archive</h1><p>A collection of posts from the original website.</p>
+{% for post in site.posts %}<article><h2><a href="{{ post.url }}">{{ post.title }}</a></h2><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date_to_string }}</time><div>{{ post.excerpt | markdownify }}</div></article>{% else %}<p>No archived posts.</p>{% endfor %}
+</div></main><footer class="footer"><div class="wrap"><div><a class="wordmark" href="/">Rodrigo Setti.</a><p>Independent projects, research, and writing.</p></div><nav aria-label="Additional links"><a href="https://github.com/rodrigosetti">GitHub ↗</a><a href="https://www.linkedin.com/in/rodrigosetti">LinkedIn ↗</a><a href="/archive.html">Blog archive</a></nav></div></footer></body></html>

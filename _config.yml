@@ -1,16 +1,8 @@
-name: Setti's
-markdown: redcarpet
-pygments: true
+name: Rodrigo Setti
+markdown: kramdown
+highlighter: rouge
 permalink: /:categories/:title
 exclude:
-    - README.md
-    - LICENSE
-
-redcarpet:
-  extensions:
-    - quote
-    - footnotes
-    - fenced_code_blocks
-    - autolink
-    - tables
-
+  - README.md
+  - LICENSE
+  - build.py
