@@ -24,3 +24,6 @@
 @media(max-width:1000px){.project-grid.two .project{display:flex}.project-grid.two .art{margin-bottom:19px}#experiments .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.hero-visual img{aspect-ratio:1.45}.project-grid.two .art{margin-bottom:14px}.novel .art{max-width:none;aspect-ratio:1/1}}
 @media(max-width:460px){.project .art,.project-grid.two .art{aspect-ratio:1/1}#experiments .project-grid{grid-template-columns:1fr}}
+
+/* Honor intrinsic responsive proportions despite HTML image dimensions. */
+.hero-visual img{height:auto;}
